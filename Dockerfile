@@ -103,6 +103,7 @@ RUN \
     certbot-dns-do \
     certbot-dns-domeneshop \
     certbot-dns-dreamhost \
+    certbot-dns-dreamhost-api \
     certbot-dns-duckdns \
     certbot-dns-dynudns \
     certbot-dns-freedns \

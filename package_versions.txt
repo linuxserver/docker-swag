@@ -6,11 +6,11 @@ alpine-baselayout               3.7.2-r1          apk
 alpine-baselayout-data          3.7.2-r1          apk                      
 alpine-keys                     2.6-r0            apk                      
 alpine-release                  3.24.4-r0         apk                      
-annotated-types                 0.8.0             python                   
+annotated-types                 0.9.0             python                   
 anyio                           4.16.0            python                   
 aom-libs                        3.14.1-r0         apk                      
 apache2-utils                   2.4.72-r0         apk                      
-apk-tools                       3.0.13-r0         apk                      
+apk-tools                       3.0.15-r0         apk                      
 apr                             1.7.6-r0          apk                      
 apr-util                        1.6.4-r0          apk                      
 argon2-libs                     20190702-r5       apk                      
@@ -23,8 +23,8 @@ azure-mgmt-dns                  9.0.0             python
 backports-tarfile               1.2.0             python                   
 bash                            5.3.9-r1          apk                      
 beautifulsoup4                  4.15.0            python                   
-boto3                           1.45.8            python                   
-botocore                        1.45.8            python                   
+boto3                           1.45.9            python                   
+botocore                        1.45.9            python                   
 brotli-libs                     1.2.1-r0          apk                      
 bs4                             0.0.2             python                   
 busybox                         1.37.0-r35        apk                      
@@ -157,8 +157,8 @@ jinja2                          3.1.6             python
 jmespath                        1.1.0             python                   
 josepy                          2.4.0             python                   
 jq                              1.8.2-r0          apk                      
-jsonpickle                      4.1.4             python                   
-libapk                          3.0.13-r0         apk                      
+jsonpickle                      5.0.0             python                   
+libapk                          3.0.15-r0         apk                      
 libassuan                       3.0.2-r0          apk                      
 libattr                         2.5.2-r2          apk                      
 libavif                         1.4.1-r0          apk                      
@@ -262,7 +262,7 @@ opentelemetry-api               1.46.2            python
 p11-kit                         0.26.2-r0         apk                      
 packaging                       26.3              python                   
 packaging                       26.4              python                   
-parsedatetime                   2.7               python                   
+parsedatetime                   2.8               python                   
 pcre2                           10.49-r0          apk                      
 perl                            5.42.3-r0         apk                      
 perl-error                      0.17030-r0        apk                      
